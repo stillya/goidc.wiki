@@ -55,7 +55,7 @@
 			<div id="nav">
 				<select id="files">
 				
-				<option value="file0">github.com/stillya/goidc/logger/logger.go (0.0%)</option>
+				<option value="file0">github.com/stillya/goidc/logger/logger.go (100.0%)</option>
 				
 				<option value="file1">github.com/stillya/goidc/provider/provider.go (0.0%)</option>
 				
@@ -63,7 +63,7 @@
 				
 				<option value="file3">github.com/stillya/goidc/user/postgres/postgres.go (85.7%)</option>
 				
-				<option value="file4">github.com/stillya/goidc/user/user.go (0.0%)</option>
+				<option value="file4">github.com/stillya/goidc/user/user.go (66.7%)</option>
 				
 				</select>
 			</div>
@@ -90,13 +90,13 @@ type L interface {
 type Func func(format string, args ...interface{})
 
 // Logf calls f(id)
-func (f Func) Logf(format string, args ...interface{}) <span class="cov0" title="0">{ f(format, args...) }</span>
+func (f Func) Logf(format string, args ...interface{}) <span class="cov8" title="1">{ f(format, args...) }</span>
 
 // NoOp logger
-var NoOp = Func(func(format string, args ...interface{}) {<span class="cov0" title="0">}</span>)
+var NoOp = Func(func(format string, args ...interface{}) {<span class="cov8" title="1">}</span>)
 
 // Std logger sends to std default logger directly
-var Std = Func(func(format string, args ...interface{}) <span class="cov0" title="0">{ log.Printf(format, args...) }</span>)
+var Std = Func(func(format string, args ...interface{}) <span class="cov8" title="1">{ log.Printf(format, args...) }</span>)
 </pre>
 		
 		<pre class="file" id="file1" style="display: none">package provider
@@ -749,11 +749,11 @@ type User struct {
         Disabled   bool                   `json:"enabled"`
 }
 
-func (u *User) SetAttr(key string, val interface{}) <span class="cov0" title="0">{
+func (u *User) SetAttr(key string, val interface{}) <span class="cov8" title="1">{
         if u.Attributes == nil </span><span class="cov0" title="0">{
                 u.Attributes = map[string]interface{}{}
         }</span>
-        <span class="cov0" title="0">u.Attributes[key] = val</span>
+        <span class="cov8" title="1">u.Attributes[key] = val</span>
 }
 </pre>
 		
